@@ -117,7 +117,7 @@ for chart_type, query in queries.items():
         plt.clf()
 
     elif chart_type == "pie_chart":
-        df.set_index('payment_type')['count'].plot.pie(autopct='%1.1f%%', title="Amount of money spent by payment method")
+        df.set_index('payment_type')['total_paid'].plot.pie(autopct='%1.1f%%', title="Amount of money spent by payment method")
         plt.ylabel("")
         plt.tight_layout()
         plt.savefig("charts/pie_chart.png")

@@ -1,0 +1,71 @@
+table_name: 5 heat map
+main_dttm_col: null
+description: null
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: data_visualization
+schema: null
+sql: "SELECT\r\n    p.product_category_name AS product_category,\r\n    s.seller_state\
+  \ AS seller_region,\r\n    COUNT(*) AS num_orders\r\nFROM olist_order_items_dataset\
+  \ oi\r\nJOIN olist_products_dataset p ON oi.product_id = p.product_id\r\nJOIN olist_sellers_dataset\
+  \ s ON oi.seller_id = s.seller_id\r\nJOIN olist_orders_dataset o ON oi.order_id\
+  \ = o.order_id\r\nGROUP BY p.product_category_name, s.seller_state\r\nORDER BY num_orders\
+  \ DESC;"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+uuid: 2be487d7-23be-4f31-8368-54c22131b7aa
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: null
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+columns:
+- column_name: num_orders
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: product_category
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: seller_region
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: null
+version: 1.0.0
+database_uuid: 595c5a4d-e43b-488c-904c-ed9d953caeb2

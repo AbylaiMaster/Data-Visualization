@@ -1,0 +1,57 @@
+table_name: 4 line chart
+main_dttm_col: month
+description: null
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: data_visualization
+schema: null
+sql: "SELECT DATE_TRUNC('month', o.order_purchase_timestamp) AS month,\r\n       COUNT(*)\
+  \ AS num_orders\r\nFROM olist_orders_dataset o\r\nJOIN olist_order_items_dataset\
+  \ oi ON o.order_id = oi.order_id\r\nJOIN olist_customers_dataset c ON o.customer_id\
+  \ = c.customer_id\r\nGROUP BY month\r\nORDER BY month;"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+uuid: 7873d2a8-b4af-45d2-9dae-59cc3c471f96
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: null
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+columns:
+- column_name: month
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATETIME
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: num_orders
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: null
+version: 1.0.0
+database_uuid: 595c5a4d-e43b-488c-904c-ed9d953caeb2

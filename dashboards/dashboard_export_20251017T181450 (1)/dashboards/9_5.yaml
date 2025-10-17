@@ -1,0 +1,145 @@
+dashboard_title: '9'
+description: null
+css: ''
+slug: null
+certified_by: ''
+certification_details: ''
+published: false
+uuid: 52b5fe18-fd6e-400f-989e-ccf84e2f3f4b
+position:
+  CHART-SbvdXjn08pAynGKc1Hy19:
+    children: []
+    id: CHART-SbvdXjn08pAynGKc1Hy19
+    meta:
+      chartId: 10
+      height: 50
+      sliceName: 9 cloud
+      uuid: 1c330df2-5e66-433c-9a69-bad7580b5779
+      width: 4
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-eH1Fo4V4yOwLIjDoSZzbK
+    type: CHART
+  DASHBOARD_VERSION_KEY: v2
+  GRID_ID:
+    children:
+    - ROW-eH1Fo4V4yOwLIjDoSZzbK
+    id: GRID_ID
+    parents:
+    - ROOT_ID
+    type: GRID
+  HEADER_ID:
+    id: HEADER_ID
+    meta:
+      text: '9'
+    type: HEADER
+  ROOT_ID:
+    children:
+    - GRID_ID
+    id: ROOT_ID
+    type: ROOT
+  ROW-eH1Fo4V4yOwLIjDoSZzbK:
+    children:
+    - CHART-SbvdXjn08pAynGKc1Hy19
+    id: ROW-eH1Fo4V4yOwLIjDoSZzbK
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+metadata:
+  chart_configuration: {}
+  global_chart_configuration:
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded: []
+    chartsInScope:
+    - 10
+  map_label_colors:
+    cama_mesa_banho: '#1FA8C9'
+    beleza_saude: '#454E7C'
+    esporte_lazer: '#5AC189'
+    moveis_decoracao: '#FF7F44'
+    informatica_acessorios: '#666666'
+    utilidades_domesticas: '#E04355'
+    relogios_presentes: '#FCC700'
+    telefonia: '#A868B7'
+    automotivo: '#3CCCCB'
+    ferramentas_jardim: '#A38F79'
+    brinquedos: '#8FD3E4'
+    cool_stuff: '#A1A6BD'
+    perfumaria: '#ACE1C4'
+    bebes: '#FEC0A1'
+    eletronicos: '#B2B2B2'
+    papelaria: '#EFA1AA'
+    fashion_bolsas_e_acessorios: '#FDE380'
+    pet_shop: '#D3B3DA'
+    moveis_escritorio: '#9EE5E5'
+    'null': '#D1C6BC'
+    consoles_games: '#454E7C'
+    malas_acessorios: '#5AC189'
+    construcao_ferramentas_construcao: '#FF7F44'
+    casa_construcao: '#666666'
+    eletrodomesticos: '#E04355'
+    eletroportateis: '#FCC700'
+    instrumentos_musicais: '#A868B7'
+    alimentos: '#3CCCCB'
+    casa_conforto: '#A38F79'
+    livros_interesse_geral: '#8FD3E4'
+    moveis_sala: '#A1A6BD'
+    agro_industria_e_comercio: '#ACE1C4'
+    alimentos_bebidas: '#FEC0A1'
+    artes: '#B2B2B2'
+    audio: '#EFA1AA'
+    bebidas: '#FDE380'
+    climatizacao: '#D3B3DA'
+    construcao_ferramentas_iluminacao: '#9EE5E5'
+    construcao_ferramentas_jardim: '#D1C6BC'
+    eletrodomesticos_2: '#D1C6BC'
+    fashion_calcados: '#454E7C'
+    industria_comercio_e_negocios: '#5AC189'
+    livros_tecnicos: '#FF7F44'
+    market_place: '#666666'
+    moveis_cozinha_area_de_servico_jantar_e_jardim: '#E04355'
+    pcs: '#FCC700'
+    telefonia_fixa: '#A868B7'
+    artes_e_artesanato: '#3CCCCB'
+    artigos_de_festas: '#A38F79'
+    artigos_de_natal: '#8FD3E4'
+    casa_conforto_2: '#A1A6BD'
+    cds_dvds_musicais: '#ACE1C4'
+    cine_foto: '#FEC0A1'
+    construcao_ferramentas_ferramentas: '#B2B2B2'
+    construcao_ferramentas_seguranca: '#EFA1AA'
+    dvds_blu_ray: '#FDE380'
+    fashion_esporte: '#D3B3DA'
+    fashion_roupa_feminina: '#9EE5E5'
+    fashion_roupa_infanto_juvenil: '#9EE5E5'
+    fashion_roupa_masculina: '#D1C6BC'
+    fashion_underwear_e_moda_praia: '#454E7C'
+    flores: '#5AC189'
+    fraldas_higiene: '#FF7F44'
+    la_cuisine: '#666666'
+    livros_importados: '#E04355'
+    moveis_colchao_e_estofado: '#FCC700'
+    moveis_quarto: '#A868B7'
+    musica: '#3CCCCB'
+    pc_gamer: '#A38F79'
+    portateis_casa_forno_e_cafe: '#8FD3E4'
+    portateis_cozinha_e_preparadores_de_alimentos: '#A1A6BD'
+    seguros_e_servicos: '#ACE1C4'
+    sinalizacao_e_seguranca: '#FEC0A1'
+    tablets_impressao_imagem: '#B2B2B2'
+  color_scheme: ''
+  refresh_frequency: 0
+  color_scheme_domain: []
+  expanded_slices: {}
+  label_colors: {}
+  shared_label_colors: []
+  timed_refresh_immune_slices: []
+  cross_filters_enabled: true
+  default_filters: '{}'
+version: 1.0.0

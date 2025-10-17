@@ -1,0 +1,57 @@
+table_name: 4 barh chart
+main_dttm_col: null
+description: null
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: data_visualization
+schema: null
+sql: "SELECT s.seller_state,\r\n       AVG(oi.freight_value) AS avg_freight\r\nFROM\
+  \ olist_order_items_dataset oi\r\nJOIN olist_sellers_dataset s ON oi.seller_id =\
+  \ s.seller_id\r\nJOIN olist_orders_dataset o ON oi.order_id = o.order_id\r\nGROUP\
+  \ BY s.seller_state\r\nORDER BY avg_freight DESC\r\nLIMIT 10;"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+uuid: 0d8dc161-add1-4046-8f77-f5fd59c240eb
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: null
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+columns:
+- column_name: avg_freight
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DECIMAL
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: seller_state
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: null
+version: 1.0.0
+database_uuid: 595c5a4d-e43b-488c-904c-ed9d953caeb2

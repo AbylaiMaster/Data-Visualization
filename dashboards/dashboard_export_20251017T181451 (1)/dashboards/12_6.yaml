@@ -1,0 +1,76 @@
+dashboard_title: '12'
+description: null
+css: ''
+slug: null
+certified_by: ''
+certification_details: ''
+published: false
+uuid: cd291444-1b0a-4031-aa73-050184f0b9e9
+position:
+  CHART-c2Bey-_51ksXOjwmicb-k:
+    children: []
+    id: CHART-c2Bey-_51ksXOjwmicb-k
+    meta:
+      chartId: 11
+      height: 50
+      sliceName: '12'
+      uuid: af16b256-6b05-4fe1-a475-22f7400f68a9
+      width: 4
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-bVj2spb2HuA8ts6Z_b68a
+    type: CHART
+  DASHBOARD_VERSION_KEY: v2
+  GRID_ID:
+    children:
+    - ROW-bVj2spb2HuA8ts6Z_b68a
+    id: GRID_ID
+    parents:
+    - ROOT_ID
+    type: GRID
+  HEADER_ID:
+    id: HEADER_ID
+    meta:
+      text: '12'
+    type: HEADER
+  ROOT_ID:
+    children:
+    - GRID_ID
+    id: ROOT_ID
+    type: ROOT
+  ROW-bVj2spb2HuA8ts6Z_b68a:
+    children:
+    - CHART-c2Bey-_51ksXOjwmicb-k
+    id: ROW-bVj2spb2HuA8ts6Z_b68a
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+metadata:
+  label_colors: {}
+  timed_refresh_immune_slices: []
+  expanded_slices: {}
+  refresh_frequency: 0
+  color_scheme: ''
+  shared_label_colors: []
+  map_label_colors: {}
+  color_scheme_domain: []
+  cross_filters_enabled: true
+  chart_configuration:
+    '11':
+      id: 11
+      crossFilters:
+        scope: global
+        chartsInScope: []
+  global_chart_configuration:
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded: []
+    chartsInScope:
+    - 11
+  default_filters: '{}'
+version: 1.0.0

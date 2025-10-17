@@ -1,0 +1,25 @@
+slice_name: 4 hist chart
+description: null
+certified_by: null
+certification_details: null
+viz_type: histogram_v2
+params:
+  datasource: 7__table
+  viz_type: histogram_v2
+  column: review_score
+  groupby:
+  - review_count
+  adhoc_filters: []
+  row_limit: 1000
+  bins: 5
+  color_scheme: supersetColors
+  show_legend: true
+  x_axis_format: SMART_NUMBER
+  y_axis_format: SMART_NUMBER
+  extra_form_data: {}
+  dashboards: []
+query_context: '{"datasource":{"id":7,"type":"table"},"force":false,"queries":[{"filters":[],"extras":{"having":"","where":""},"applied_time_extras":{},"columns":["review_count","review_score"],"annotation_layers":[],"row_limit":1000,"series_limit":0,"order_desc":true,"url_params":{},"custom_params":{},"custom_form_data":{},"post_processing":[{"operation":"histogram","options":{"column":"review_score","groupby":["review_count"],"bins":5}}]}],"form_data":{"datasource":"7__table","viz_type":"histogram_v2","column":"review_score","groupby":["review_count"],"adhoc_filters":[],"row_limit":1000,"bins":5,"color_scheme":"supersetColors","show_legend":true,"x_axis_format":"SMART_NUMBER","y_axis_format":"SMART_NUMBER","extra_form_data":{},"dashboards":[],"force":false,"result_format":"json","result_type":"full"},"result_format":"json","result_type":"full"}'
+cache_timeout: null
+uuid: 2de950df-363d-42c2-998c-338d14f5ad00
+version: 1.0.0
+dataset_uuid: 3bb36cd0-b7c9-4b0b-a088-ae5b2dccef8f
