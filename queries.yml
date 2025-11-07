@@ -1,0 +1,55 @@
+pg_database_size:
+  query: "SELECT datname, pg_database_size(datname) as size_bytes FROM pg_database;"
+  metrics:
+    - datname:
+        usage: "LABEL"
+    - size_bytes:
+        usage: "GAUGE"
+
+pg_stat_activity_count:
+  query: "SELECT current_database() as datname, state, count(*) as connections FROM pg_stat_activity GROUP BY current_database(), state;"
+  metrics:
+    - datname:
+        usage: "LABEL"
+    - state:
+        usage: "LABEL"
+    - connections:
+        usage: "GAUGE"
+
+pg_table_count:
+  query: "SELECT current_database() as datname, count(*) as tables FROM information_schema.tables WHERE table_schema = 'public';"
+  metrics:
+    - datname:
+        usage: "LABEL"
+    - tables:
+        usage: "GAUGE"
+
+pg_stat_io_reads:
+  query: "SELECT current_database() as datname, sum(blks_read) as blks_read_total FROM pg_stat_database GROUP BY current_database();"
+  metrics:
+    - datname:
+        usage: "LABEL"
+    - blks_read_total:
+        usage: "COUNTER"
+
+pg_stat_io_hits:
+  query: "SELECT current_database() as datname, sum(blks_hit) as blks_hit_total FROM pg_stat_database GROUP BY current_database();"
+  metrics:
+    - datname:
+        usage: "LABEL"
+    - blks_hit_total:
+        usage: "COUNTER"
+
+pg_stat_statements_calls:
+  query: "SELECT current_database() as datname, sum(calls) as calls_total FROM pg_stat_statements GROUP BY current_database();"
+  metrics:
+    - datname:
+        usage: "LABEL"
+    - calls_total:
+        usage: "COUNTER"
+
+pg_uptime_seconds:
+  query: "SELECT extract(epoch FROM now() - pg_postmaster_start_time()) as uptime;"
+  metrics:
+    - uptime:
+        usage: "GAUGE"

@@ -1,0 +1,28 @@
+groups:
+  - name: node.rules
+    rules:
+      - alert: HighCPU
+        expr: 100 - (avg by(instance) (rate(node_cpu_seconds_total{mode="idle"}[5m])) * 100) > 85
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "High CPU usage on {{ $labels.instance }}"
+
+      - alert: LowDisk
+        expr: node_filesystem_free_bytes{mountpoint="/"} < 5 * 1024 * 1024 * 1024
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Less than 5GB free disk on {{ $labels.instance }}"
+
+  - name: postgres.rules
+    rules:
+      - alert: PostgresDown
+        expr: up{job="postgres_exporter"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Postgres exporter is down"
